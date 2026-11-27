@@ -1,16 +1,16 @@
-## Hi there 👋
+## HELLO YOUU GUYSS
 
-<!--
-**Clydechte/Clydechte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="736" height="787" alt="23096" src="https://github.com/user-attachments/assets/ed483efc-7366-40a9-a45c-ef0a7cfe7593" />
 
-Here are some ideas to get you started:
+I go by he/they
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌼
+
+
+I really love south park as you can tell...
+I love making new friends so dont be shy 👀
+
+🌼
+
+You can call me Clyde or whatever you wanna.
+<img width="707" height="707" alt="23098" src="https://github.com/user-attachments/assets/ad5514e5-579f-4edb-b58d-8b5a170880fb" />
